@@ -23,3 +23,15 @@ button,.btn{color:#30252A}
 [data-theme=dark] :is(td,th){border-color:#45333A}
 [data-theme=dark] .muted{color:#B9A7AD}
 [data-theme=dark] .chip{background:#4A2F39;border-color:#D97998;color:#F8ECEF}
+@media (max-width:640px){
+header.top nav{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:.5rem .25rem}
+header.top nav>a:first-child{grid-column:1/4;grid-row:1}
+header.top nav>button{grid-column:4;grid-row:1;justify-self:end}
+header.top nav>a:not(:first-child){grid-row:2;text-align:center;white-space:nowrap;font-size:.875rem;padding:.4rem}
+}
+@media (max-width:640px){
+header.top nav{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:.5rem .25rem}
+header.top nav>a:first-child{grid-column:1/4;grid-row:1}
+header.top nav>button{grid-column:4;grid-row:1;justify-self:end}
+header.top nav>a:not(:first-child){grid-row:2;text-align:center;white-space:nowrap;font-size:.875rem;padding:.4rem}
+}
