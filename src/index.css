@@ -35,3 +35,9 @@ header.top nav>a:first-child{grid-column:1/4;grid-row:1}
 header.top nav>button{grid-column:4;grid-row:1;justify-self:end}
 header.top nav>a:not(:first-child){grid-row:2;text-align:center;white-space:nowrap;font-size:.875rem;padding:.4rem}
 }
+@media (max-width:640px){
+header.top nav{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:.5rem .25rem}
+header.top nav>a:first-child{grid-column:1/4;grid-row:1}
+header.top nav>button{grid-column:4;grid-row:1;justify-self:end}
+header.top nav>a:not(:first-child){grid-row:2;text-align:center;white-space:nowrap;font-size:.875rem;padding:.4rem}
+}
